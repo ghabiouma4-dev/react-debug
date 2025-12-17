@@ -1,5 +1,5 @@
 import { useState } from "react";
-import User from "./user";
+import User from "./";
 
 function App() {
   const [name, setName] = useState("Oumayma");
@@ -8,7 +8,7 @@ function App() {
   return (
     <div>
       <h1>React Debug App</h1>
-      <User name={name} />
+      <User name={name} age={age} />
       <button onClick={() => setAge(age + 1)}>
         زيد العمر
       </button>

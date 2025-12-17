@@ -8,7 +8,7 @@ function App() {
   return (
     <div>
       <h1>React Debug App</h1>
-      <User name={name} age={age} />
+      <User name={name} />
       <button onClick={() => setAge(age + 1)}>
         زيد العمر
       </button>
